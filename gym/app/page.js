@@ -322,7 +322,7 @@ function WaterTile({ day, iso, isToday, now }) {
       <p className="tiny muted">
         {left === 0
           ? `✓ ${(ml / 1000).toFixed(1).replace('.', ',')} L · objetivo cumplido`
-          : `${(ml / 1000).toFixed(1).replace('.', ',')} de ${DAILY_TARGETS.waterMl / 1000} L · faltan ${left} vasos${isToday && glasses < expected ? ` · a esta hora ~${expected}` : ''}`}
+          : `${(ml / 1000).toFixed(1).replace('.', ',')} de ${String(DAILY_TARGETS.waterMl / 1000).replace('.', ',')} L · faltan ${left} vasos${isToday && glasses < expected ? ` · a esta hora ~${expected}` : ''}`}
       </p>
       <div className="tile-foot">
         <button className="icon-btn sm" onClick={() => add(-1)} aria-label="Quitar vaso">

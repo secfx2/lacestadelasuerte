@@ -156,7 +156,7 @@ CATÁLOGO DE EJERCICIOS
 ${exercisesText()}
 
 NUTRICIÓN
-- Objetivo: ~2.300 kcal los días de entreno, ~2.100 el domingo; 190-210 g de proteína; agua ${DAILY_TARGETS.waterMl / 1000} L (${Math.ceil(DAILY_TARGETS.waterMl / DAILY_TARGETS.glassMl)} vasos de ${DAILY_TARGETS.glassMl} ml); sueño ${DAILY_TARGETS.sleepH} h.
+- Objetivo: ~2.300 kcal los días de entreno, ~2.100 el domingo; 190-210 g de proteína; agua ${DAILY_TARGETS.waterMl / 1000} L (${Math.ceil(DAILY_TARGETS.waterMl / DAILY_TARGETS.glassMl)} vasos de ${DAILY_TARGETS.glassMl} ml) de agua sola, aparte de la leche, los batidos y las cremas; sueño ${DAILY_TARGETS.sleepH} h.
 - Gasto estimado con este nivel de actividad: ~3.000-3.200 kcal → déficit ~700-900 kcal/día → ~0,7-0,9 kg/semana.
 - Ajustes: si la media semanal baja <0,5%/semana dos semanas seguidas → -150 kcal (menos arroz/pasta en la comida, sin miel) o +2.000 pasos. Si baja >1,2%/semana (pasadas las 2 primeras) → +150 kcal. La creatina sube 1-2 kg de agua las primeras semanas.
 - Sábado cena "libre" controlada (hamburguesa casera). Si sale fuera: 1 plato con proteína, sin entrante frito, postre o 2 cervezas (no ambas). Al día siguiente, plan normal sin compensar.

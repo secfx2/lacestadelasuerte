@@ -382,7 +382,7 @@ export const NO_SUPPLEMENTS = [
 
 // Hábitos clave
 export const DAILY_TARGETS = {
-  waterMl: 3500,
+  waterMl: 2500, // agua "a palo seco"; con la leche, los batidos, las cremas y la comida se llega a ~3,5 L de líquido
   glassMl: 250,
   sleepH: 8,
   proteinG: 190,
@@ -403,7 +403,7 @@ export const JAWLINE = {
   intro: 'La mandíbula marcada es en un 80% bajar grasa corporal. Por debajo de ~15% empieza a aparecer y por debajo de ~12% se marca de verdad. El resto suma, pero poco.',
   items: [
     { t: 'Grasa corporal', d: 'Lo principal. Todo este plan va de esto: al bajar de 94 a ~80 kg la cara cambia muchísimo.' },
-    { t: 'Sodio, alcohol y sueño', d: 'Mucha sal procesada, alcohol y dormir poco = cara hinchada por retención. Bebe tus 3,5 L de agua.' },
+    { t: 'Sodio, alcohol y sueño', d: 'Mucha sal procesada, alcohol y dormir poco = cara hinchada por retención. Bebe tus 2,5 L de agua.' },
     { t: 'Cuello fuerte (sin peso)', d: 'Un cuello más fuerte enmarca la mandíbula. Como se te carga con el trabajo, nada de discos: isométricos suaves con la mano el jueves y estiramientos a diario. Mira la guía de cuello.' },
     { t: 'Postura', d: 'La cabeza adelantada crea papada visual. Haz 2 × 10 chin tucks al día (meter barbilla hacia atrás, como haciendo papada, 3 s) y face pulls en el gym.' },
     { t: 'Masticar', d: 'El chicle duro (tipo mastic) puede hipertrofiar un poco el masetero. Máx. 20-30 min al día y para si te duele la articulación (ATM).' },
@@ -421,7 +421,7 @@ export const NECK_CARE = {
     { t: 'Si te da en mitad del entreno', d: 'Para, siéntate, respira lento y bebe agua. No sigas con ejercicios pesados ese día: termina con algo suave o vete a casa. Levántate despacio de los bancos y de la prensa.' },
     { t: 'En el trabajo', d: 'Pantalla a la altura de los ojos y a un brazo de distancia; codos apoyados; los pies en el suelo. Cada 45-60 min levántate 2 minutos: 10 chin tucks, hombros atrás y el estiramiento de trapecio (30 s por lado).' },
     { t: 'Cada día (3 minutos)', d: 'Chin tucks 2 × 10, estiramiento de trapecio y del elevador de la escápula 2 × 30 s por lado y face pulls / remos en el gym para la espalda alta. Calor local (ducha caliente) por la noche si lo notas cargado.' },
-    { t: 'Ayuda también', d: 'Dormir bien (almohada que deje el cuello recto, no dos almohadas), beber tus 3,5 L, no estar muchas horas sin comer y ir con la cafeína con calma (máx. 1-2 cafés).' },
+    { t: 'Ayuda también', d: 'Dormir bien (almohada que deje el cuello recto, no dos almohadas), beber tus 2,5 L de agua, no estar muchas horas sin comer y ir con la cafeína con calma (máx. 1-2 cafés).' },
     { t: 'Ve al médico ya si…', d: 'el mareo es fuerte o dura, o aparece con dolor de cabeza muy intenso y brusco, visión doble, dificultad para hablar o tragar, hormigueo o debilidad en brazos o cara, o tras un golpe. Eso no es tensión: es urgencia.' },
   ],
 };

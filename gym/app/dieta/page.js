@@ -156,7 +156,7 @@ function Menu({ dayIdx, todayIdx, onDay }) {
         </span>
       </div>
       <p className="tiny faint" style={{ marginTop: 12 }}>
-        Agua: {DAILY_TARGETS.waterMl / 1000} L al día. Pesa la comida en crudo las 2 primeras semanas; luego ya lo harás a ojo.
+        Agua: {String(DAILY_TARGETS.waterMl / 1000).replace('.', ',')} L al día (la leche, los batidos y las cremas suman aparte). Pesa la comida en crudo las 2 primeras semanas; luego ya lo harás a ojo.
       </p>
     </>
   );
