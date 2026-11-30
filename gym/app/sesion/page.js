@@ -102,6 +102,7 @@ function Sesion() {
                   />
                 ))}
               </div>
+              {ex.photoNote && <div className="tiny muted">📷 {ex.photoNote}</div>}
               {it.sets && (
                 <div className="row wrap" style={{ gap: 6 }}>
                   <span className="pill lime">

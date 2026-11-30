@@ -72,6 +72,8 @@ export default function ExerciseDetail({ id, compact = false }) {
         <Flip id={ex.id} name={ex.name} />
       )}
 
+      {ex.photoNote && <div className="tiny muted">📷 {ex.photoNote}</div>}
+
       <div className="stack" style={{ gap: 8 }}>
         <MuscleChips ex={ex} />
         <p className="small muted">

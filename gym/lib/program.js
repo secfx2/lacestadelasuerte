@@ -320,7 +320,9 @@ export function cardioForDay(workout, phase) {
   }
   return {
     title: `${phase.cardioMin}' cinta inclinada`,
-    detail: 'Inclinación 8-12%, velocidad 5-5,5 km/h, sin agarrarte. Justo después de las pesas.',
+    detail: phase.key === 'adaptacion'
+      ? 'Empieza al 6 % de inclinación y 4,5 km/h, sin agarrarte: tienes que poder hablar. Cada semana, 1 punto más de inclinación o 0,5 km/h más, hasta 10-12 % y 5-5,5 km/h.'
+      : 'Inclinación 8-12 % y 5-5,5 km/h, sin agarrarte (o lo máximo a lo que hayas llegado subiendo 1 punto por semana). Tienes que poder hablar. Justo después de las pesas.',
     minutes: phase.cardioMin,
     exerciseId: 'cinta-inclinada',
   };

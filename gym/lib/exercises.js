@@ -121,7 +121,7 @@ export const EXERCISES = [
     alt: { id: null, text: 'Cruce de poleas de pie o aperturas con mancuernas' },
   },
   {
-    id: 'elevacion-lateral-polea', name: 'Elevación lateral unilateral en polea', img: 'Cable_Seated_Lateral_Raise', anim: 'lateralRaiseCable', primary: ['delts'], secondary: [], equip: 'Polea baja con maneral',
+    id: 'elevacion-lateral-polea', name: 'Elevación lateral unilateral en polea', img: 'Standing_Low-Pulley_Deltoid_Raise', anim: 'lateralRaiseCable', primary: ['delts'], secondary: [], equip: 'Polea baja con maneral',
     zone: 'Zona de poleas (torre de cruce de poleas / multipolea).',
     setup: [
       'Polea en la posición más baja con un maneral (estribo).',
@@ -129,7 +129,7 @@ export const EXERCISES = [
       'Puedes sujetarte a la torre con la otra mano e inclinarte un poco hacia fuera.',
     ],
     steps: [
-      'Con el codo ligeramente flexionado, sube el brazo hacia el lado hasta la altura del hombro.',
+      'Ponte de lado a la polea baja y coge el maneral con la mano más alejada de la máquina: el cable cruza por delante del cuerpo. Agárrate a la máquina con la otra mano.', 'Con el codo ligeramente flexionado, sube el brazo hacia el lado hasta la altura del hombro.',
       'Pausa 1 s arriba soltando el aire.',
       'Baja en 2-3 s hasta que la mano quede delante de la cadera, sin soltar la tensión.',
       'Haz todas las reps con un brazo y luego cambia.',
@@ -502,14 +502,14 @@ export const EXERCISES = [
     alt: { id: 'press-hombro-maquina', text: 'Press de hombro en máquina' },
   },
   {
-    id: 'elevacion-lateral-maquina', name: 'Elevaciones laterales en máquina', img: 'Seated_Side_Lateral_Raise', anim: 'lateralRaiseSeated', primary: ['delts'], secondary: [], equip: 'Máquina de laterales (o mancuernas sentado)',
+    id: 'elevacion-lateral-maquina', name: 'Elevaciones laterales en máquina', img: 'Seated_Side_Lateral_Raise', photoNote: 'Las fotos son de la versión con mancuernas sentado. En la máquina el movimiento es el mismo: te sientas, los cojines van por fuera de los codos y subes los codos hasta la altura de los hombros.', anim: 'lateralRaiseSeated', primary: ['delts'], secondary: [], equip: 'Máquina de laterales (o mancuernas sentado)',
     zone: 'Zona de máquinas guiadas: "Lateral Raise". Si no hay, mancuernas sentado en un banco.',
     setup: [
       'Ajusta el asiento para que el hombro quede alineado con el eje de giro.',
       'Apoya el lateral del antebrazo o el codo en los rodillos; pecho contra el apoyo si lo tiene.',
     ],
     steps: [
-      'Sube los brazos hacia los lados empujando con los codos hasta la altura de los hombros.',
+      'Ajusta el asiento para que tus hombros queden a la altura del eje de giro de la máquina, con los cojines por fuera de los codos.', 'Sube los brazos hacia los lados empujando con los codos hasta la altura de los hombros.',
       'Pausa 1 s arriba, soltando el aire.',
       'Baja en 2-3 s sin dejar que las placas choquen.',
       'Última serie: myo-reps (al fallo técnico, 5 respiraciones, 3-5 reps más, repite 2-3 veces).',

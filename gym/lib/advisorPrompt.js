@@ -150,7 +150,7 @@ FASES (por semana desde el inicio)
 ${phasesText()}
 
 Progresión: doble progresión. Cuando completa todas las series en el tope del rango de reps, sube peso (+2,5 kg máquinas/barra, +1-2 kg mancuernas). RIR = repeticiones en recámara.
-Cardio: tras las pesas, cinta inclinada (8-12%, 5-5,5 km/h, sin agarrarse) los días de torso; bici suave los días de pierna. ${DOUBLE_SESSION.text}
+Cardio: tras las pesas, cinta inclinada los días de torso (empieza en 6 % y 4,5 km/h y sube 1 punto de inclinación o 0,5 km/h por semana hasta 10-12 % y 5-5,5 km/h, sin agarrarse; con 97 kg y recién empezado, el 8-12 % le resultó demasiado duro); bici suave los días de pierna. ${DOUBLE_SESSION.text}
 
 CATÁLOGO DE EJERCICIOS
 ${exercisesText()}
