@@ -131,12 +131,13 @@ const PIERNA_5 = {
   name: 'Pierna completa',
   subtitle: 'Cuádriceps · Femoral · Glúteo · Gemelo',
   emoji: '🦵',
-  focus: 'Toda la pierna en un día: cuádriceps, cadena posterior y glúteo (tu punto a mejorar). Mucho gasto calórico.',
+  focus: 'Toda la pierna en un día sin cargar la lumbar: cuádriceps, femoral y glúteo (tu punto a mejorar). Mucho gasto calórico.',
+  // Sin peso muerto rumano (le carga la lumbar) ni hip thrust con barra (incómodo con el gym lleno):
+  // el femoral va con dos curls y el glúteo con la prensa de pies altos y la abducción.
   items: [
-    ['sentadilla-hack', 3, 8, 10, 150],
-    ['peso-muerto-rumano', 3, 8, 10, 150],
-    ['hip-thrust', 3, 8, 12, 120, 'Pausa 1 s arriba apretando el glúteo. Es tu ejercicio clave para el glúteo.'],
-    ['prensa', 2, 10, 12, 120, 'Pies altos y algo abiertos en la plataforma: más glúteo.'],
+    ['sentadilla-hack', 3, 8, 10, 150, 'Espalda baja siempre pegada al respaldo: si se despega abajo, no bajes tanto.'],
+    ['prensa', 3, 10, 12, 120, 'Pies altos y algo abiertos en la plataforma: más glúteo. Si hay máquina de hip thrust libre, puedes cambiar una serie por 12 reps ahí.'],
+    ['curl-femoral-tumbado', 3, 10, 12, 75, 'Cadera pegada al banco: sustituye al peso muerto rumano sin cargar la lumbar.'],
     ['curl-femoral-sentado', 3, 10, 12, 75],
     ['abduccion-cadera', 3, 15, 20, 60, 'Inclínate un poco hacia delante: trabaja la parte alta del glúteo.'],
     ['gemelo-sentado', 2, 12, 15, 60],
